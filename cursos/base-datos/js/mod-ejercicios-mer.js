@@ -175,7 +175,7 @@ registerModule({
       c1.append(el('details', {}, el('summary', {}, ej.n + ' — ' + ej.origen), cuerpo));
     });
 
-    c1.append(el('p', { class: 'fuente' }, 'Fuente: archivos .drawio de «Ayudantía / Semana 1» (ejercicios 1 a 3) y de «Ayudantía / Semana 1 / Guía de Ejercicios» (ejercicios 1 a 8), Canvas 2026-2. Los enunciados vienen de «Ayudantía 1 — Repaso de MER» (Ricardo Parra), diapositivas 6 a 8, y de «Guía de Ejercicios — Modelo Entidad-Relación» en PDF. Los comentarios en cursiva bajo cada solución son propios; los .drawio no traen texto explicativo.'));
+    c1.append(el('p', { class: 'fuente' }, 'Fuente: archivos .drawio de «Ayudantía / Semana 1» (ejercicios 1 a 3) y de «Ayudantía / Semana 1 / Guía de Ejercicios» (ejercicios 1 a 8), Canvas 2026-2. Los enunciados vienen de «Ayudantía 1 — Repaso de MER», diapositivas 6 a 8, y de «Guía de Ejercicios — Modelo Entidad-Relación» en PDF. Los comentarios en cursiva bajo cada solución son propios; los .drawio no traen texto explicativo.'));
     sec.append(c1);
 
     /* ---- Card 2: sin solución ---- */

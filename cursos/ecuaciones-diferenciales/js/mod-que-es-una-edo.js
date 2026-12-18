@@ -10,7 +10,7 @@ registerModule({id:'que-es-una-edo',title:'Qué es una EDO',unidad:'I',semanas:[
     c1.append(el('p',{},'Cuando en esa ecuación es posible despejar $y\'$, toma la forma explícita:'));
     c1.append(el('div',{class:'formula',html:'$$y\'=f(x,y)$$'}));
     c1.append(el('p',{class:'note'},'La diferencia con una ecuación algebraica común: acá lo que no se conoce no es un número, sino una función completa — "resolver" la EDO es encontrar esa función $y(x)$.'));
-    c1.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", profesor Miguel Borbolla — Introducción, Ecuaciones Diferenciales, Canvas 2026-2.'));
+    c1.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables" — Introducción, Ecuaciones Diferenciales, Canvas 2026-2.'));
     sec.append(c1);
 
     /* -------- Card 2: orden, grado y linealidad -------- */
@@ -64,7 +64,7 @@ registerModule({id:'que-es-una-edo',title:'Qué es una EDO',unidad:'I',semanas:[
       el('input',{type:'range',min:'-2',max:'2',step:'0.1',value:String(Cfam),oninput:e=>{ Cfam=parseFloat(e.target.value); planoFam.redibujar(); }})
     ));
     c4.append(el('p',{class:'note'},'Todas las curvas grises son soluciones de la misma EDO — difieren solo en $C$. La azul es la que corresponde al valor de $C$ del control. Si además pidieran, por ejemplo, $y(0)=3$, eso fijaría $C=1{,}5$ (porque en $x=0$ la fórmula da $y=2C$) y de toda la familia quedaría una sola curva: la solución particular.'));
-    c4.append(el('p',{class:'fuente'},'Fuente: familia de soluciones del Ejemplo 1 del apunte "Variables separables", profesor Miguel Borbolla (resuelto paso a paso en el tema de variables separables); la idea de familia + condición inicial ilustrada acá es elaboración propia.'));
+    c4.append(el('p',{class:'fuente'},'Fuente: familia de soluciones del Ejemplo 1 del apunte "Variables separables" (resuelto paso a paso en el tema de variables separables); la idea de familia + condición inicial ilustrada acá es elaboración propia.'));
     sec.append(c4);
 
     /* -------- Card 5: problema de valor inicial -------- */
@@ -92,6 +92,6 @@ registerModule({id:'que-es-una-edo',title:'Qué es una EDO',unidad:'I',semanas:[
       P.curva(()=>0,{color:'--s6',grosor:2});
     });
     c6.append(el('p',{class:'note'},'El campo (rayitas) es el de $y\'=\\dfrac{xy}{x^2+4}$ — la misma EDO de la card "Solución general y particular". Encima, cuatro curvas de la familia $y=C\\sqrt{x^2+4}$ (azul) y la solución trivial $y=0$ (naranjo, $C=0$): las cinco quedan tangentes a las rayitas en cada punto por el que pasan, que es justamente lo que significa ser solución de $y\'=f(x,y)$.'));
-    c6.append(el('p',{class:'fuente'},'Fuente: EDO y familia de soluciones del Ejemplo 1 del apunte "Variables separables", profesor Miguel Borbolla; el campo de direcciones como herramienta de visualización es elaboración propia (no aparece dibujado en el apunte, que solo entrega la fórmula).'));
+    c6.append(el('p',{class:'fuente'},'Fuente: EDO y familia de soluciones del Ejemplo 1 del apunte "Variables separables"; el campo de direcciones como herramienta de visualización es elaboración propia (no aparece dibujado en el apunte, que solo entrega la fórmula).'));
     sec.append(c6);
   }});

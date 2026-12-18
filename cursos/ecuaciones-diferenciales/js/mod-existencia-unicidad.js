@@ -12,7 +12,7 @@ registerModule({id:'existencia-unicidad',title:'Operadores lineales, existencia 
       ['Interés compuesto continuo (apunte, Actividad inicial)','$\\dfrac{dS}{dt}=rS$']
     ]});
     c1.append(el('p',{class:'note'},'Los tres comparten el mismo patrón: una ley física o financiera describe cómo cambia una cantidad ($x$, $T$, $S$) en función de su propio estado — y esa relación ES la ecuación diferencial. La de Newton queda de segundo orden (aparece $x\'\'$); las otras dos, de primer orden. Las dos últimas se resuelven paso a paso más adelante (tema de variables separables).'));
-    c1.append(el('p',{class:'fuente'},'Fuente: Calendarización oficial 2026-2 de Ecuaciones Diferenciales, Unidad I, semana 1 ("Planteamiento de las ecuaciones diferenciales. Ejemplos: Segunda Ley de Newton, Ley de Enfriamiento de Newton, etc."); apunte "Variables separables", profesor Miguel Borbolla, sección 2 (Actividad inicial: crecimiento del dinero), Canvas 2026-2.'));
+    c1.append(el('p',{class:'fuente'},'Fuente: Calendarización oficial 2026-2 de Ecuaciones Diferenciales, Unidad I, semana 1 ("Planteamiento de las ecuaciones diferenciales. Ejemplos: Segunda Ley de Newton, Ley de Enfriamiento de Newton, etc."); apunte "Variables separables", sección 2 (Actividad inicial: crecimiento del dinero), Canvas 2026-2.'));
     sec.append(c1);
 
     /* -------- Card 2: operadores diferenciales lineales -------- */

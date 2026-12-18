@@ -1,5 +1,5 @@
 registerModule({id:'separables',title:'Variables separables',unidad:'I',semanas:[2],evaluacion:['control-1','certamen-1'],
-  lead:'La primera técnica de resolución: cuándo una EDO se puede reescribir para dejar toda la x de un lado y toda la y del otro, y de ahí integrar directo. Sigue el apunte del profesor Miguel Borbolla paso a paso.',
+  lead:'La primera técnica de resolución: cuándo una EDO se puede reescribir para dejar toda la x de un lado y toda la y del otro, y de ahí integrar directo. Sigue el apunte del ramo paso a paso.',
   build(sec){
 
     /* -------- Card 1: actividad inicial, crecimiento del dinero -------- */
@@ -14,7 +14,7 @@ registerModule({id:'separables',title:'Variables separables',unidad:'I',semanas:
       {tex:'S(0)=C\\ \\Longrightarrow\\ k=C\\ \\Longrightarrow\\ S(t)=Ce^{rt}',nota:'Usando el valor conocido S(0)=C (el capital inicial), queda la función de crecimiento del dinero.'}
     ],{modId:'separables',titulo:'Actividad inicial: crecimiento del dinero, dS/dt=rS'});
     c1.append(el('p',{class:'note'},'Esta misma EDO — una cantidad que cambia en proporción a sí misma — es el patrón detrás de todo crecimiento (o decaimiento) exponencial, y reaparece más adelante en este tema (modelo de crecimiento exponencial, sección 6.1 del apunte).'));
-    c1.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", profesor Miguel Borbolla, sección 2 (Actividad inicial: crecimiento del dinero), Ecuaciones Diferenciales, Canvas 2026-2.'));
+    c1.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", sección 2 (Actividad inicial: crecimiento del dinero), Ecuaciones Diferenciales, Canvas 2026-2.'));
     sec.append(c1);
 
     /* -------- Card 2: definición -------- */
@@ -35,7 +35,7 @@ registerModule({id:'separables',title:'Variables separables',unidad:'I',semanas:
       el('li',{html:'$\\dfrac{dy}{dx}=-\\dfrac{x+2y}{x-5y}$ — numerador y denominador mezclan x e y linealmente; no se puede aislar una función pura de x de una pura de y.'}),
       el('li',{html:'$y\'=\\dfrac{x+xy^2}{x+4y}$ — el numerador sí factoriza como $x(1+y^2)$, pero el denominador $x+4y$ NO es puramente de y (a diferencia del ítem 3 de la lista de arriba, donde el denominador era $4y$): no se puede separar.'})
     ));
-    c2.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", profesor Miguel Borbolla, sección 3 (definición y las dos listas de ejemplos), Ecuaciones Diferenciales, Canvas 2026-2.'));
+    c2.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", sección 3 (definición y las dos listas de ejemplos), Ecuaciones Diferenciales, Canvas 2026-2.'));
     sec.append(c2);
 
     /* -------- Card 3: la técnica en 3 (4) pasos -------- */
@@ -49,7 +49,7 @@ registerModule({id:'separables',title:'Variables separables',unidad:'I',semanas:
       el('li',{},el('b',{},'Paso 3 — integrar ambos lados: '),el('span',{html:'se obtiene una relación $G(y)=F(x)+C$, la solución general implícita.'})),
       el('li',{},el('b',{},'Paso 4 — despejar y, si es posible: '),'para dejar la solución general en forma explícita.')
     ));
-    c3.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", profesor Miguel Borbolla, sección 3.1 (Técnica de resolución de una EDO de variables separables), Ecuaciones Diferenciales, Canvas 2026-2.'));
+    c3.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", sección 3.1 (Técnica de resolución de una EDO de variables separables), Ecuaciones Diferenciales, Canvas 2026-2.'));
     sec.append(c3);
 
     /* -------- Card 4: Ejemplo 1 y Ejemplo 2 del apunte -------- */
@@ -74,7 +74,7 @@ registerModule({id:'separables',title:'Variables separables',unidad:'I',semanas:
       {tex:'y=5\\sqrt{1+x^2}-1',nota:'Solución particular que cumple y(0)=4.'}
     ],{modId:'separables',titulo:'Ejemplo 2 del apunte: y′=x(1+y)/(1+x²), y(0)=4'});
     c4.append(el('p',{class:'note'},el('b',{},'Verificación por sustitución: '),'con $y=5\\sqrt{1+x^2}-1$, $y\'=\\dfrac{5x}{\\sqrt{1+x^2}}$. Lado derecho: $\\dfrac{x(1+y)}{1+x^2}=\\dfrac{x\\cdot5\\sqrt{1+x^2}}{1+x^2}=\\dfrac{5x}{\\sqrt{1+x^2}}$ — coincide con y′. Y $y(0)=5\\sqrt1-1=4$, la condición pedida.'));
-    c4.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", profesor Miguel Borbolla, sección 3.2 (Ejemplos desarrollados 1 y 2), Ecuaciones Diferenciales, Canvas 2026-2. La misma EDO del Ejemplo 2 es, además, la pregunta 2 de la Pauta Control 1 semana 1 2026 (con y(0)=e−1 en vez de y(0)=4) — ver el tema "Qué es una EDO".'));
+    c4.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", sección 3.2 (Ejemplos desarrollados 1 y 2), Ecuaciones Diferenciales, Canvas 2026-2. La misma EDO del Ejemplo 2 es, además, la pregunta 2 de la Pauta Control 1 semana 1 2026 (con y(0)=e−1 en vez de y(0)=4) — ver el tema "Qué es una EDO".'));
     sec.append(c4);
 
     /* -------- Card 5: ley de enfriamiento de Newton -------- */
@@ -100,7 +100,7 @@ registerModule({id:'separables',title:'Variables separables',unidad:'I',semanas:
       P.punto(119,80,{color:'--s6',etiqueta:'(119, 80°)'});
     });
     c5.append(el('p',{class:'note'},'La curva (azul) parte en 350° y se acerca cada vez más despacio a la línea punteada de 70° (temperatura ambiente) sin llegar nunca a tocarla — así se ve, geométricamente, que $\\lim_{t\\to\\infty}T(t)=70$. Los puntos marcados son los dos datos usados: a los 45 min el objeto está a 150°, y llega a 80° recién cerca de los 119 min.'));
-    c5.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", profesor Miguel Borbolla, sección 4.1 (Ley de enfriamiento de Newton), Ecuaciones Diferenciales, Canvas 2026-2.'));
+    c5.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", sección 4.1 (Ley de enfriamiento de Newton), Ecuaciones Diferenciales, Canvas 2026-2.'));
     sec.append(c5);
 
     /* -------- Card 6: sobre el peso de una persona -------- */
@@ -116,8 +116,8 @@ registerModule({id:'separables',title:'Variables separables',unidad:'I',semanas:
     ],{modId:'separables',titulo:'Peso de una persona: solución general de dw/dt=(K−17,5w)/3500'});
     c6.append(el('p',{class:'note'},el('b',{},'Verificación por sustitución (vale para cualquier C): '),'con $w=\\dfrac{K}{17{,}5}+Ce^{-0{,}005t}$, $\\dfrac{dw}{dt}=-0{,}005Ce^{-0{,}005t}$. Y $\\dfrac{K-17{,}5w}{3500}=\\dfrac{K-17{,}5(\\frac{K}{17{,}5}+Ce^{-0{,}005t})}{3500}=\\dfrac{-17{,}5Ce^{-0{,}005t}}{3500}=-0{,}005Ce^{-0{,}005t}$ — coincide con dw/dt para cualquier valor de C, así que la solución general está correctamente derivada.'));
     c6.append(el('p',{},el('b',{},'Parte (b): '),'con $K=2000$, $w(0)=180$: el apunte reemplaza directamente y da $C\\approx63{,}72$, con lo que $w=\\dfrac{2000}{17{,}5}+63{,}72\\,e^{-0{,}005t}$, y despejando $t$ para $w=170$ obtiene $t\\approx26{,}84$ días (≈27 días).'));
-    c6.append(el('p',{class:'note'},el('b',{},'Nota de verificación: '),'recalculando C directamente de $w(0)=180=\\dfrac{2000}{17{,}5}+C$ da $C=180-114{,}29\\approx65{,}71$, no los $63{,}72$ que escribe el apunte — hay una pequeña inconsistencia aritmética en el original del profesor. La fórmula general (verificada arriba) es correcta para cualquier C; se deja registrada la cifra del apunte porque es la que aparece efectivamente en la fuente, junto con esta observación para que no genere confusión al recalcular.'));
-    c6.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", profesor Miguel Borbolla, sección 4.2 (Sobre el peso de una persona), Ecuaciones Diferenciales, Canvas 2026-2.'));
+    c6.append(el('p',{class:'note'},el('b',{},'Nota de verificación: '),'recalculando C directamente de $w(0)=180=\\dfrac{2000}{17{,}5}+C$ da $C=180-114{,}29\\approx65{,}71$, no los $63{,}72$ que escribe el apunte — hay una pequeña inconsistencia aritmética en el apunte original. La fórmula general (verificada arriba) es correcta para cualquier C; se deja registrada la cifra del apunte porque es la que aparece efectivamente en la fuente, junto con esta observación para que no genere confusión al recalcular.'));
+    c6.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", sección 4.2 (Sobre el peso de una persona), Ecuaciones Diferenciales, Canvas 2026-2.'));
     sec.append(c6);
 
     /* -------- Card 7: ejercicios -------- */
@@ -176,6 +176,6 @@ registerModule({id:'separables',title:'Variables separables',unidad:'I',semanas:
         el('div',{class:'formula',html:'$$\\dfrac{dy}{y(1-y)}=\\dfrac{dx}{x}\\ \\Longrightarrow\\ \\ln\\Big|\\dfrac{y}{1-y}\\Big|=\\ln|x|+C\\ \\Longrightarrow\\ y=\\dfrac{Kx}{1+Kx}$$'}),
         el('p',{class:'note'},'Misma estructura logística que el ejercicio 1 del apunte, ahora con x en vez de $e^{-x}$ como variable de la familia.')));
 
-    c7.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", profesor Miguel Borbolla, secciones 5 y 6 (Ejercicios propuestos y Actividades propuestas de modelado); ejercicios (8), (11) y (18) de "ejercicios_variables_separables.pdf", Canvas 2026-2 — resueltos y verificados acá.'));
+    c7.append(el('p',{class:'fuente'},'Fuente: apunte "Variables separables", secciones 5 y 6 (Ejercicios propuestos y Actividades propuestas de modelado); ejercicios (8), (11) y (18) de "ejercicios_variables_separables.pdf", Canvas 2026-2 — resueltos y verificados acá.'));
     sec.append(c7);
   }});

@@ -8,7 +8,7 @@ registerModule({
     const c1 = el('div', { class: 'card' });
     c1.append(el('h3', {}, 'La definición'));
     c1.append(el('p', {}, 'Una base de datos es una ', el('b', {}, 'colección organizada de datos estructurados'), '. Los datos que hay dentro tienen un sentido para el objetivo por el cual se hizo la colección.'));
-    c1.append(el('p', {}, 'La versión corta que usó el profesor: ', el('b', {}, 'no se mezclan peras con manzanas'), '.'));
+    c1.append(el('p', {}, 'La versión corta: ', el('b', {}, 'no se mezclan peras con manzanas'), '.'));
     c1.append(el('p', { class: 'note' }, 'De ahí sale la propiedad que más se repite en el curso: una base de datos es ', el('b', {}, 'temática'), '. Tiene un asunto. Si no lo tiene, no está organizada — es un depósito.'));
     c1.append(el('p', {}, 'Cuatro afirmaciones que conviene poder repetir de memoria:'));
     c1.append(el('ul', {},

@@ -14,7 +14,7 @@ registerModule({
         el('li', {}, '¿Cuántos ', el('b', {}, 'A'), ' puede tener un ', el('b', {}, 'B'), '?'))));
     c1.append(el('p', {}, el('b', {}, 'Regla práctica: '), 'si en un sentido hay "muchos" y en el otro "uno", la relación es ', el('b', {}, '1:N'), '. Si hay "muchos" en ambos sentidos, es ', el('b', {}, 'N:M'), '.'));
     c1.append(el('p', { class: 'note' }, 'El orden importa al escribirla. «Cliente 1:N Vehículo» y «Vehículo N:1 Cliente» dicen lo mismo, pero hay que leer de qué lado está el 1. Por eso conviene anotar la cardinalidad ', el('em', {}, 'pegada'), ' a cada entidad en el diagrama, no en el medio de la línea.'));
-    c1.append(el('p', { class: 'fuente' }, 'Fuente: «Ayudantía 1 — Repaso de MER», diapositiva 5 (Ricardo Parra), Canvas 2026-2. La observación sobre dónde anotar la cardinalidad es propia.'));
+    c1.append(el('p', { class: 'fuente' }, 'Fuente: «Ayudantía 1 — Repaso de MER», diapositiva 5, Canvas 2026-2. La observación sobre dónde anotar la cardinalidad es propia.'));
     sec.append(c1);
 
     /* -------- Card 2: 1:N -------- */

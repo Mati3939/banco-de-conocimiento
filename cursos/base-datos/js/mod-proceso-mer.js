@@ -83,7 +83,7 @@ registerModule({
       el('summary', {}, 'De dónde sale este desarrollo (importante)'),
       el('div', {},
         el('p', {}, 'Los cuatro nombres de los pasos —levantamiento, agrupación, diagramación, depuración— y el caso de estudio son de la clase: están en las diapositivas 2, 4, 5 y 6 de «Bases de datos 04», y cada paso tiene su propia diapositiva (10 a 17).'),
-        el('p', {}, el('b', {}, 'Pero esas ocho diapositivas están vacías'), ': solo llevan el título («Levantamiento», «Levantamiento / Resultado», «Agrupación», y así). El desarrollo lo hizo el profesor en vivo y no quedó en el archivo.'),
+        el('p', {}, el('b', {}, 'Pero esas ocho diapositivas están vacías'), ': solo llevan el título («Levantamiento», «Levantamiento / Resultado», «Agrupación», y así). El desarrollo se hizo en vivo en clase y no quedó en el archivo.'),
         el('p', { class: 'note' }, 'Entonces: el diagrama de arriba, la agrupación en tres grupos, las cardinalidades y las dos decisiones de depuración son ', el('b', {}, 'reconstrucción propia'), ' a partir del enunciado y de las reglas del propio curso (maestro/transacción, clave compuesta en transacciones, atributo derivado). Si en clase salió otro modelo, ese manda. Vale la pena contrastarlo con los apuntes o con la grabación.')
       )));
     c2.append(el('p', { class: 'fuente' }, 'Fuente: «Bases de datos 04», diapositivas 2, 4, 5, 6 y 10 a 17, Canvas 2026-2. Ver la nota de arriba: las diapositivas 10 a 17 solo contienen los títulos de los pasos.'));
