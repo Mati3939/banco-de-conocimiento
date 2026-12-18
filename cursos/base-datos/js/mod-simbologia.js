@@ -35,7 +35,7 @@ registerModule({
       el('li', {}, el('b', {}, 'Compuesto'), ' → se puede descomponer en partes con sentido propio. El caso típico es ', el('b', {}, 'dirección'), ' = calle + número + comuna.')
     ));
     c1.append(el('p', { class: 'note' }, 'Los tres últimos —multivaluado, derivado y compuesto— aparecen explícitamente pedidos en los enunciados de este semestre: tanto el MER de Bomberos como el de cuentas corrientes exigen "al menos un atributo compuesto, uno derivado y uno multivalor". Conviene tenerlos a mano, no descubrirlos en el certamen.'));
-    c1.append(el('p', { class: 'fuente' }, 'Fuente: «Ayudantía 1 — Repaso de MER», diapositiva 4 (Ricardo Parra, r.parraj@udd.cl), y «Bases de datos 03», diapositivas 8 a 12, Canvas 2026-2. El diagrama reúne en un solo dibujo los símbolos que las diapositivas muestran por separado.'));
+    c1.append(el('p', { class: 'fuente' }, 'Fuente: «Ayudantía 1 — Repaso de MER», diapositiva 4 (Ricardo Parra), y «Bases de datos 03», diapositivas 8 a 12, Canvas 2026-2. El diagrama reúne en un solo dibujo los símbolos que las diapositivas muestran por separado.'));
     sec.append(c1);
 
     /* -------- Card 2: las dos notaciones -------- */
